@@ -1,7 +1,8 @@
 # Adrian_Progra-II
 
 <p align="center">
-  <img src="assets/adrian-chiapella.jpg" alt="Adrián Chiapella" width="300" style="border-radius: 50%;" />
+  <img src="assets/adrian-chiapella.jpg" alt="Adrián Chiapella" width="300"
+       style="border: 6px solid #444; border-radius: 16px; padding: 4px;" />
 </p>
 
 ## Sobre mí
